@@ -332,7 +332,7 @@ public class MeshDecimatorWindow : EditorWindow
         int n = 0;
         var renderers = targetRoot != null
             ? targetRoot.GetComponentsInChildren<Renderer>(true)
-            : FindObjectsOfType<Renderer>();
+            : Resources.FindObjectsOfTypeAll<Renderer>();
         foreach (var r in renderers)
         {
             var m = GetMesh(r);
