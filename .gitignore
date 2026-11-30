@@ -1,0 +1,19 @@
+# Unity
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+*.csproj
+*.sln
+*.user
+*.userprefs
+.vs/
+.idea/
+# VCC / VPM
+# (keep package.json, README.md, LICENSE at repo root)
+# OS
+.DS_Store
+Thumbs.db
