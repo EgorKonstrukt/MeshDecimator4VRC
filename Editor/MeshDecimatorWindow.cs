@@ -46,7 +46,7 @@ public class MeshDecimatorWindow : EditorWindow
 
     private string T(string ru, string en) { return lang == 0 ? ru : en; }
 
-    private void OnEnable() { lang = EditorPrefs.GetInt(LangKey, 0); }
+    private void OnEnable() { lang = EditorPrefs.GetInt(LangKey, 1); }
 
     private void SetLang(int v)
     {
