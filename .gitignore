@@ -17,3 +17,5 @@ MemoryCaptures/
 # OS
 .DS_Store
 Thumbs.db
+
+Dist/

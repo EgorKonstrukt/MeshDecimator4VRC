@@ -1,0 +1,18 @@
+{
+  "id": "com.zarrakun.tools",
+  "url": "https://raw.githubusercontent.com/EgorKonstrukt/MeshDecimator4VRC/master/Docs/listing.json",
+  "name": "Zarrakun Tools",
+  "author": { "name": "Zarrakun" },
+  "description": "VPM listing: VRChat Mesh Decimator",
+  "packages": {
+    "com.zarrakun.meshdecimator": {
+      "versions": {
+        "1.0.0": {
+          "url": "https://github.com/EgorKonstrukt/MeshDecimator4VRC/releases/download/v1.0.0/com.zarrakun.meshdecimator-1.0.0.zip",
+          "zipSHA256": "612b599e8a55ce9c0ad030c3061716ed318aeb3039c74ac66814d747ddedf04c"
+        }
+      }
+    }
+  }
+}
+
