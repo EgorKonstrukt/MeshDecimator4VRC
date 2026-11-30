@@ -2,7 +2,7 @@
   "name": "com.zarrakun.meshdecimator",
   "version": "1.0.0",
   "displayName": "VRChat Mesh Decimator",
-  "description": "In-Editor quadric mesh decimation for VRChat avatars. Reduces triangle count on mesh copies (FBX files stay untouched), preserves skinning, blendshapes, materials and UVs. No Blender needed.",
+  "description": "In-Editor quadric mesh decimation for VRChat avatars (RU/EN). Reduces triangle count on mesh copies (FBX files stay untouched), preserves skinning, blendshapes, materials and UVs. No Blender needed. / Упрощение мешей аватара прямо в Unity (RU/EN).",
   "unity": "2022.3",
   "author": {
     "name": "Zarrakun"
