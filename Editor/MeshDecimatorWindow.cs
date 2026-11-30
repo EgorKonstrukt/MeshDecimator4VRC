@@ -184,7 +184,8 @@ public class MeshDecimatorWindow : EditorWindow
             T("   →   Прогноз: ", "   →   Projected: ") + proj +
             T("   (срез: ", "   (cut: ") + (cur - proj) + ")");
         float p = cur > 0 ? 1f - (float)(proj - targetTotal) / cur : 0f;
-        EditorGUILayout.ProgressBar(Mathf.Clamp01(p),
+        Rect pr = EditorGUILayout.GetControlRect(false, 18);
+        EditorGUI.ProgressBar(pr, Mathf.Clamp01(p),
             proj <= targetTotal ? T("Влезает в цель ✓", "Fits target ✓") : T("Не влезает в цель", "Over target"));
 
         EditorGUILayout.Space();
